@@ -12,4 +12,3 @@ Un Espace Numérique de Travail (ENT) est un portail internet éducatif permetta
 * Gestion de la bibliothèque
 * Gestion des documents administratifs
 * Gestion du personnel
- ![Outils utillisés]((https://github.com/[Alhaiane]/[School-Management-System]/blob/[master]/Tools.jpg?raw=true))
